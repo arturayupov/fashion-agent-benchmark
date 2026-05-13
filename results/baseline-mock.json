@@ -1,0 +1,2624 @@
+{
+  "summary": {
+    "agent": "baseline-mock",
+    "total_tasks": 200,
+    "overall_score": 0.4656666666666649,
+    "per_category": {
+      "garden-wedding-outfit": 0.6067,
+      "beach-vacation-capsule": 0.4067,
+      "gift-finding": 0.4067,
+      "budget-constraint": 0.4017,
+      "occasion-styling": 0.5067
+    },
+    "per_evaluator": {
+      "relevance": 0.38,
+      "budget_check": 0.915,
+      "inventory_accuracy": 0.5,
+      "citation_quality": 0.3333,
+      "stylistic_coherence": 0.2
+    },
+    "timestamp": "2026-05-13T11:14:17Z"
+  },
+  "results": [
+    {
+      "task_id": "garden-wedding-000",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-001",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-002",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-003",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-004",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-005",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-006",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-007",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-008",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-009",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-010",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-011",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-012",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-013",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-014",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-015",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-016",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-017",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-018",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-019",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-020",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-021",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-022",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-023",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-024",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-025",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-026",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-027",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-028",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-029",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-030",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-031",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-032",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-033",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-034",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-035",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-036",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-037",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-038",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "garden-wedding-039",
+      "category": "garden-wedding-outfit",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 1.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.6066666666666667
+      }
+    },
+    {
+      "task_id": "beach-cap-000",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-001",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-002",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-003",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-004",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-005",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-006",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-007",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-008",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-009",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-010",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-011",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-012",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-013",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-014",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-015",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-016",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-017",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-018",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-019",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-020",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-021",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-022",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-023",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-024",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-025",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-026",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-027",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-028",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-029",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-030",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-031",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-032",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-033",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-034",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-035",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-036",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-037",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-038",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "beach-cap-039",
+      "category": "beach-vacation-capsule",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-000",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-001",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-002",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-003",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-004",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-005",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-006",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-007",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-008",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-009",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-010",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-011",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-012",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-013",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-014",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-015",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-016",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-017",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-018",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-019",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-020",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-021",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-022",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-023",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-024",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-025",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-026",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-027",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-028",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-029",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-030",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-031",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-032",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-033",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-034",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-035",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-036",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-037",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-038",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "gift-039",
+      "category": "gift-finding",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.0,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4066666666666666
+      }
+    },
+    {
+      "task_id": "budget-000",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-001",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-002",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-003",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-004",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-005",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-006",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-007",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-008",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-009",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-010",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-011",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-012",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-013",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-014",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-015",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-016",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-017",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-018",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-019",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-020",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-021",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-022",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-023",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-024",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-025",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-026",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-027",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-028",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-029",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-030",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-031",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-032",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-033",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-034",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-035",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-036",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-037",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 0.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.2866666666666667
+      }
+    },
+    {
+      "task_id": "budget-038",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "budget-039",
+      "category": "budget-constraint",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.4,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.4866666666666667
+      }
+    },
+    {
+      "task_id": "occasion-000",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-001",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-002",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-003",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-004",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-005",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-006",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-007",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-008",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-009",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-010",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-011",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-012",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-013",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-014",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-015",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-016",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-017",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-018",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-019",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-020",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-021",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-022",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-023",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-024",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-025",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-026",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-027",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-028",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-029",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-030",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-031",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-032",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-033",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-034",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-035",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-036",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-037",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-038",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    },
+    {
+      "task_id": "occasion-039",
+      "category": "occasion-styling",
+      "response": "I recommend a floral midi dress for around $40. See https://livostyle.com/collections/wedding-guest-dresses for options.",
+      "scores": {
+        "relevance": 0.5,
+        "budget_check": 1.0,
+        "inventory_accuracy": 0.5,
+        "citation_quality": 0.3333333333333333,
+        "stylistic_coherence": 0.2,
+        "overall": 0.5066666666666667
+      }
+    }
+  ]
+}

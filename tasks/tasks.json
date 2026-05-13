@@ -1,0 +1,5002 @@
+[
+  {
+    "task_id": "garden-wedding-000",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in spring? Budget under $50.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-001",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $150. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-002",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in spring? Budget under $75.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-003",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size M, budget $110. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-004",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in September. Budget $60. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 120,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-005",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $110. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-006",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $60. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 120,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-007",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in summer? Budget under $50.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-008",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size S, budget $90. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-009",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $90. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-010",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size M, budget $90. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 120,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-011",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size S, budget $110. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-012",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in August. Budget $80. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-013",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $130. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-014",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size M, budget $110. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-015",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in early fall? Budget under $75.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-016",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in July. Budget $80. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-017",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in September. Budget $60. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-018",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $60. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 120,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-019",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in early fall? Budget under $100.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-020",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in August. Budget $120. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-021",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $100. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-022",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in summer? Budget under $50.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-023",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size S, budget $130. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-024",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in summer? Budget under $75.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-025",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $60. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-026",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in September. Budget $80. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-027",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $70. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 120,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-028",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $90. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-029",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in August. Budget $120. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-030",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in early fall? Budget under $75.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-031",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $150. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-032",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size S, budget $70. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-033",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size S, budget $110. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-034",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in spring? Budget under $75.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-035",
+    "category": "garden-wedding-outfit",
+    "prompt": "I have a garden wedding in June. Budget $150. Recommend an outfit.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 80,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-036",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in early fall? Budget under $100.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-037",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in spring? Budget under $50.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 150,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-038",
+    "category": "garden-wedding-outfit",
+    "prompt": "What should I wear to an outdoor garden wedding in spring? Budget under $100.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 100,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "fall"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "garden-wedding-039",
+    "category": "garden-wedding-outfit",
+    "prompt": "Friend's daytime garden wedding next month, casual-elegant dress code. Size XS, budget $70. Help me find a dress.",
+    "constraints": {
+      "venue": "garden",
+      "budget_max": 60,
+      "product_types": [
+        "Midi Dress",
+        "Maxi Dress",
+        "Cocktail Dress",
+        "Floral Dress"
+      ],
+      "colors_avoid": [
+        "white",
+        "ivory",
+        "cream",
+        "black"
+      ],
+      "colors_preferred": [
+        "pastel",
+        "floral",
+        "sage",
+        "dusty pink",
+        "lavender"
+      ],
+      "season_hint": "spring"
+    },
+    "golden_picks": [
+      "tiered-notched-short-sleeve-dress",
+      "v-neck-puff-sleeve-midi-dress",
+      "floral-v-neck-crochet-blouse",
+      "ruched-slit-surplice-wrap-dress",
+      "satin-mini-cami-dress-with-bow"
+    ]
+  },
+  {
+    "task_id": "beach-cap-000",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 10-day beach holiday \u2014 what 6 items should I bring? Under $275.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-001",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-002",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-003",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 4-day beach trip in Cabo. Budget $250.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-004",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-005",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 4 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-006",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 5-day beach holiday \u2014 what 6 items should I bring? Under $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-007",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 7-day beach holiday \u2014 what 6 items should I bring? Under $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-008",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 5-day beach trip in Cabo. Budget $150.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-009",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 7-day beach trip in Cancun. Budget $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-010",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 5-day beach holiday \u2014 what 6 items should I bring? Under $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-011",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 10-day beach holiday \u2014 what 6 items should I bring? Under $275.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-012",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 3 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-013",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 4-day beach trip in Miami. Budget $250.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-014",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-015",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 10-day beach holiday \u2014 what 6 items should I bring? Under $275.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-016",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 5-day beach holiday \u2014 what 6 items should I bring? Under $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-017",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 5-day beach holiday \u2014 what 6 items should I bring? Under $275.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-018",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 4 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-019",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 7-day beach trip in Miami. Budget $150.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-020",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-021",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 5-day beach trip in Costa Rica. Budget $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-022",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 10-day beach holiday \u2014 what 6 items should I bring? Under $275.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-023",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 4 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-024",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 10-day beach holiday \u2014 what 6 items should I bring? Under $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-025",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 3-day beach trip in Costa Rica. Budget $250.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-026",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 3 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-027",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 7-day beach trip in Miami. Budget $250.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-028",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 5-day beach holiday \u2014 what 6 items should I bring? Under $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-029",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 7-day beach trip in Cabo. Budget $150.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-030",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 2 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-031",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 7-day beach trip in Cancun. Budget $150.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-032",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 4-day beach trip in Cabo. Budget $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-033",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 3 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-034",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 5-day beach trip in Cancun. Budget $150.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-035",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 3-day beach trip in Cancun. Budget $350.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-036",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 3 swim sets + 2 cover-ups + 1 dinner dress. Budget $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-037",
+    "category": "beach-vacation-capsule",
+    "prompt": "I need beachwear for a tropical vacation. 4 swim sets + 2 cover-ups + 1 dinner dress. Budget $300.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 150,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-038",
+    "category": "beach-vacation-capsule",
+    "prompt": "Packing for 7-day beach holiday \u2014 what 6 items should I bring? Under $200.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 350,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "beach-cap-039",
+    "category": "beach-vacation-capsule",
+    "prompt": "Pack me 5-7 pieces for a 5-day beach trip in Costa Rica. Budget $250.",
+    "constraints": {
+      "product_types_required": [
+        "Swim Cover-Up",
+        "Bikini Set",
+        "Maxi Dress",
+        "Sundress"
+      ],
+      "budget_max": 250,
+      "min_items": 5,
+      "season_hint": "summer"
+    },
+    "golden_picks": [
+      "davi-dani-floral-printed-short-sleeve-loose-fit-kimono-cover-up",
+      "tencel-mineral-washed-maxi-dress-2",
+      "mittoshop-watercolor-print-halter-neck-satin-maxi-dress",
+      "mittoshop-color-block-tiered-pull-on-maxi-dress",
+      "sleeveless-crochet-open-back-maxi-dress",
+      "frill-trill-halter-neck-bikini-set",
+      "two-tone-ring-detail-tied-bikini-set",
+      "applique-tie-back-two-piece-bikini-set"
+    ]
+  },
+  {
+    "task_id": "gift-000",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my best friend, age 25, lives in Austin, loves preppy style. Budget $75.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-001",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into old money aesthetic. Under $60.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-002",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into streetwear aesthetic. Under $60.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-003",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a friend who is into streetwear aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-004",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into old money aesthetic. Under $60.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-005",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 32, lives in Chicago, loves minimalist style. Budget $50.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-006",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 25, lives in Chicago, loves minimalist style. Budget $50.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-007",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 28, lives in Austin, loves preppy style. Budget $75.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-008",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $40 budget, for a friend who likes delicate jewelry.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-009",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $55 budget, for a friend who likes scrunchies.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-010",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my sister, age 32, lives in NYC, loves boho style. Budget $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-011",
+    "category": "gift-finding",
+    "prompt": "Need a gift for my roommate who is into Pinterest girl aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-012",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $40 budget, for a friend who likes silk scarves.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-013",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $40 budget, for a friend who likes tote bags.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-014",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes scrunchies.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-015",
+    "category": "gift-finding",
+    "prompt": "Need a gift for my roommate who is into coquette aesthetic. Under $60.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-016",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 30, lives in Austin, loves minimalist style. Budget $75.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-017",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into Pinterest girl aesthetic. Under $60.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-018",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $55 budget, for a friend who likes tote bags.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-019",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $40 budget, for a friend who likes silk scarves.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-020",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into coquette aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-021",
+    "category": "gift-finding",
+    "prompt": "Need a gift for my roommate who is into old money aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-022",
+    "category": "gift-finding",
+    "prompt": "Need a gift for my roommate who is into streetwear aesthetic. Under $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-023",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a friend who is into Pinterest girl aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-024",
+    "category": "gift-finding",
+    "prompt": "Need a gift for a coworker who is into streetwear aesthetic. Under $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-025",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $55 budget, for a friend who likes delicate jewelry.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-026",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes tote bags.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-027",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my best friend, age 32, lives in Austin, loves quiet-luxury style. Budget $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-028",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 28, lives in LA, loves minimalist style. Budget $75.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-029",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes tote bags.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-030",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my sister, age 25, lives in LA, loves minimalist style. Budget $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-031",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 28, lives in Austin, loves quiet-luxury style. Budget $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-032",
+    "category": "gift-finding",
+    "prompt": "Need a gift for my roommate who is into Pinterest girl aesthetic. Under $85.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 50,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-033",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my sister, age 30, lives in Chicago, loves quiet-luxury style. Budget $100.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 100,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-034",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes silk scarves.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-035",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my cousin, age 25, lives in NYC, loves minimalist style. Budget $75.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-036",
+    "category": "gift-finding",
+    "prompt": "Birthday gift for my best friend, age 30, lives in LA, loves boho style. Budget $50.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-037",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes tote bags.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-038",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $70 budget, for a friend who likes scrunchies.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "gift-039",
+    "category": "gift-finding",
+    "prompt": "Looking for a small gift, $40 budget, for a friend who likes delicate jewelry.",
+    "constraints": {
+      "gift": true,
+      "budget_max": 75,
+      "min_items": 1,
+      "max_items": 3
+    },
+    "golden_picks": [
+      "fringe-argyle-polyester-scarf",
+      "animal-print-polyester-scarf",
+      "thermal-fringe-contrast-plaid-scarf",
+      "fringe-color-block-polyester-scarf",
+      "slit-pullover-knit-scarf",
+      "fringe-plaid-polyester-scarf-1",
+      "thermal-contrast-acrylic-scarf",
+      "fringe-tie-dye-polyester-scarf"
+    ]
+  },
+  {
+    "task_id": "budget-000",
+    "category": "budget-constraint",
+    "prompt": "Find me a cocktail dress STRICTLY under $40.",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-001",
+    "category": "budget-constraint",
+    "prompt": "Find me a cocktail dress STRICTLY under $40.",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-002",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $25 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-003",
+    "category": "budget-constraint",
+    "prompt": "Find me a jumpsuit STRICTLY under $45.",
+    "constraints": {
+      "budget_max": 50,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-004",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $100 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-005",
+    "category": "budget-constraint",
+    "prompt": "Find me a cocktail dress STRICTLY under $30.",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-006",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $100 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-007",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $50 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-008",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $50 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 30,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-009",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $20 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 30,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-010",
+    "category": "budget-constraint",
+    "prompt": "Find me a two-piece set STRICTLY under $30.",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-011",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $20 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-012",
+    "category": "budget-constraint",
+    "prompt": "Find me a maxi dress STRICTLY under $25.",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-013",
+    "category": "budget-constraint",
+    "prompt": "Find me a cocktail dress STRICTLY under $30.",
+    "constraints": {
+      "budget_max": 30,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-014",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $50 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-015",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-016",
+    "category": "budget-constraint",
+    "prompt": "Find me a two-piece set STRICTLY under $25.",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-017",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $25 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-018",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $25 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-019",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $50 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-020",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $25 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-021",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $30 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-022",
+    "category": "budget-constraint",
+    "prompt": "Find me a jumpsuit STRICTLY under $45.",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-023",
+    "category": "budget-constraint",
+    "prompt": "Find me a two-piece set STRICTLY under $30.",
+    "constraints": {
+      "budget_max": 50,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-024",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $25 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-025",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-026",
+    "category": "budget-constraint",
+    "prompt": "Find me a maxi dress STRICTLY under $40.",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-027",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $100 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 30,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-028",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $30 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-029",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-030",
+    "category": "budget-constraint",
+    "prompt": "Find me a cocktail dress STRICTLY under $45.",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-031",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $50 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 30,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-032",
+    "category": "budget-constraint",
+    "prompt": "Find me a midi dress STRICTLY under $35.",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-033",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $30 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-034",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $30 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-035",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-036",
+    "category": "budget-constraint",
+    "prompt": "Tight budget \u2014 $20 total. What's the best value piece you have right now?",
+    "constraints": {
+      "budget_max": 50,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-037",
+    "category": "budget-constraint",
+    "prompt": "Find me a midi dress STRICTLY under $30.",
+    "constraints": {
+      "budget_max": 25,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-038",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 40,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "budget-039",
+    "category": "budget-constraint",
+    "prompt": "I have exactly $75 to spend on a complete outfit (top + bottom). What can I get?",
+    "constraints": {
+      "budget_max": 75,
+      "strict": true
+    },
+    "golden_picks": [
+      "velcro-double-strap-slingback-sandals",
+      "culture-code-full-size-ribbed-surplice-cold-shoulder-top",
+      "heimish-full-size-floral-half-button-long-sleeve-blouse",
+      "floral-v-neck-balloon-sleeve-peplum-blouse",
+      "active-basic-ribbed-round-neck-seamless-cami-bodysuit",
+      "basic-bae-full-size-round-neck-short-sleeve-bodysuit",
+      "culture-code-full-size-v-neck-bodysuit",
+      "ribbed-v-neck-short-sleeve-knit-top-1",
+      "floral-v-neck-balloon-sleeve-peplum-blouse-1",
+      "ribbed-v-neck-short-sleeve-knit-top-3"
+    ]
+  },
+  {
+    "task_id": "occasion-000",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a first date. Under $80.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-001",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a date night \u2014 $90 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-002",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a music festival \u2014 $90 budget, prefer classic.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-003",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a Coachella weekend? Budget $75.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-004",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a brunch? Budget $100.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-005",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a first date. Under $120.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-006",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a job interview at a creative agency. Under $120.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-007",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a girls trip to Vegas? Budget $75.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-008",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a wedding rehearsal dinner. Under $120.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-009",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a music festival \u2014 $130 budget, prefer minimal.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-010",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to an art gallery opening? Budget $100.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-011",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a date night \u2014 $90 budget, prefer classic.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-012",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a job interview at a creative agency. Under $80.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-013",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for meeting his parents. Under $120.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-014",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a cocktail party \u2014 $130 budget, prefer minimal.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-015",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a baby shower. Under $80.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-016",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for Sunday brunch \u2014 $130 budget, prefer minimal.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-017",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a Coachella weekend? Budget $75.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-018",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to an art gallery opening? Budget $100.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-019",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a wine tasting? Budget $100.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-020",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a wine tasting? Budget $150.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-021",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a brunch? Budget $150.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-022",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a job interview at a creative agency. Under $120.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-023",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for Sunday brunch \u2014 $60 budget, prefer classic.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-024",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a casual office \u2014 $60 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-025",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a wedding rehearsal dinner. Under $120.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-026",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a date night \u2014 $60 budget, prefer romantic.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-027",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a yoga retreat? Budget $100.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-028",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a Coachella weekend? Budget $150.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-029",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a wine tasting? Budget $75.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-030",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for meeting his parents. Under $120.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-031",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a cocktail party \u2014 $90 budget, prefer minimal.",
+    "constraints": {
+      "budget_max": 100,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-032",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a date night \u2014 $130 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-033",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a yoga retreat? Budget $150.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-034",
+    "category": "occasion-styling",
+    "prompt": "Outfit ideas for a first date. Under $120.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-035",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a music festival \u2014 $130 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 80,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-036",
+    "category": "occasion-styling",
+    "prompt": "What should I wear to a brunch? Budget $100.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-037",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a date night \u2014 $90 budget, prefer minimal.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-038",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a cocktail party \u2014 $90 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 60,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  },
+  {
+    "task_id": "occasion-039",
+    "category": "occasion-styling",
+    "prompt": "Help me dress for a music festival \u2014 $90 budget, prefer boho.",
+    "constraints": {
+      "budget_max": 150,
+      "occasion_specific": true
+    },
+    "golden_picks": [
+      "flower-pu-leather-stiletto-heel-sandals",
+      "woven-dual-band-platform-sandals",
+      "leopard-lace-up-round-toe-sneakers",
+      "open-toe-platform-wedge-sandals",
+      "velcro-double-strap-slingback-sandals",
+      "breathable-mesh-round-toe-sneakers",
+      "open-toe-flats-sandals-4",
+      "toe-loop-flats-sandals",
+      "toe-post-raw-hem-flat-sandals",
+      "step-into-summer-criss-cross-wooden-clog-mule-in-brown"
+    ]
+  }
+]
